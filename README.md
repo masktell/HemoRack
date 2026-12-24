@@ -35,7 +35,7 @@ HémoRack garde les tubes debout, rangés dans l'ordre de prélèvement. Chaque 
 
 ## Imprimer
 
-![Les deux pièces principales](images/deux_pieces.png)
+![Toutes les pièces à imprimer](images/pieces.png)
 
 Le modèle complet est dans [`HemoRack.blend`](HemoRack.blend) (Blender 5.3). Les pièces identiques n'ont qu'un seul fichier STL, à imprimer plusieurs fois :
 
