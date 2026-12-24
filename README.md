@@ -66,8 +66,10 @@ Le modèle complet est dans [`HemoRack.blend`](HemoRack.blend) (Blender 5.3). Le
 
 - Filament (FDM), PLA standard ou mat, sans supports, en gardant l'orientation des fichiers
 - Unité : **millimètres**. À l'import, l'anneau doit mesurer 19 mm, le point 5 mm, le petit point et la goupille 4 mm
-- Bloc : couche de 0,2 mm, 3 ou 4 parois, remplissage de 15 à 20 %
-- Plaque : couche de 0,1 mm et buse de 0,2 mm conseillées pour les petits textes, remplissage de 100 %
+- Buse de **0,4 mm**, ou plus fine : les textes et les traits en relief font environ 0,5 mm de large au minimum
+- Couche de 0,2 mm, première couche comprise, pour que le passage au noir tombe juste
+- Bloc : 3 ou 4 parois, remplissage de 15 à 20 %
+- Plaque : remplissage de 100 %, avec la détection des parois fines activée si le logiciel la propose
 - Petites pièces : remplissage de 100 %
 
 **Montage**
